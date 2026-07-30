@@ -1,0 +1,14 @@
+.heart-drop {
+    position: fixed;
+    top: -10px;
+    z-index: 9999;
+    pointer-events: none;
+    animation: jatuh linear forwards;
+}
+
+@keyframes jatuh {
+    to {
+        transform: translateY(105vh) rotate(360deg);
+        opacity: 0;
+    }
+}
